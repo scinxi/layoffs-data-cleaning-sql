@@ -27,7 +27,7 @@ The goal of this project is to turn the raw `layoffs` data into a clean table th
 - MySQL Workbench
 
 ## Cleaning Process
-The full code is in [`sql/Data%20Cleaning%20Project.sql`](sql/Data%20Cleaning%20Project.sql). I followed 4 main steps:
+The full code is in [`sql/Data_Cleaning_Project.sql`](sql/Data_Cleaning_Project.sql). I followed 4 main steps:
 
 1. Remove duplicates
 2. Standardize the data
