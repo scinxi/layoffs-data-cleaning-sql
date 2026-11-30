@@ -10,6 +10,9 @@ from layoffs;
 -- 4. Remove any columns
 
 -- REMOVING DUPLICATES
+
+-- CREATING STAGING TABLE
+
 create table layoffs_staging
 like layoffs;
 
@@ -114,6 +117,8 @@ set `date` = STR_TO_DATE(`date`, '%m/%d/%Y');
 alter table layoffs_staging2
 modify column `date` date;
 
+-- NULL VALUES AND BLANK VALUES
+
 select *
 from layoffs_staging2
 where total_laid_off is null
@@ -148,6 +153,8 @@ and t2.industry is not null;
 
 select *
 from layoffs_staging2;
+
+-- REMOVING UNNEEDED ROWS AND COLUMNS
 
 select *
 from layoffs_staging2
