@@ -92,3 +92,5 @@ I checked the result using the company `Casper`, which had duplicate rows.
 **Muhammad Haziq Fahmi bin Abdullah**
 Mathematics student, Universiti Teknologi Malaysia (UTM)
 https://github.com/scinxi | www.linkedin.com/in/haziqfahmiabdullah 
+
+Based on [Alex The Analyst's Learn SQL Beginner to Advanced in Under 4 Hours](https://www.youtube.com/watch?v=OT1RErkfLNQ&t=10822s).
