@@ -6,7 +6,7 @@ This is my first data project for my portfolio. I took a raw dataset of company 
 The goal of this project is to turn the raw `layoffs` data into a clean table that is ready for analysis.
 
 ## Dataset
-- **File:** `data/layoffs.csv`
+- **File:** [data/layoffs.csv](data/layoffs.csv)
 - **Source:** https://github.com/AlexTheAnalyst/MySQL-YouTube-Series/blob/main/Portfolio%20Project%20-%20Data%20Cleaning.sql
 - **Size:** 2,361 rows and 9 columns (before cleaning)
 
@@ -27,7 +27,7 @@ The goal of this project is to turn the raw `layoffs` data into a clean table th
 - MySQL Workbench
 
 ## Cleaning Process
-The full code is in `sql/Data_Cleaning_Project.sql`. I followed 4 main steps:
+The full code is in [`sql/Data_Cleaning_Project.sql`](sql/Data_Cleaning_Project.sql). I followed 4 main steps:
 
 1. Remove duplicates
 2. Standardize the data
