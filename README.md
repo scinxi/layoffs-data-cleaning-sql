@@ -7,7 +7,7 @@ The goal of this project is to turn the raw `layoffs` data into a clean table th
 
 ## Dataset
 - **File:** [data/layoffs.csv](data/layoffs.csv)
-- **Source:** https://github.com/AlexTheAnalyst/MySQL-YouTube-Series/blob/main/Portfolio%20Project%20-%20Data%20Cleaning.sql
+- **Source:** https://github.com/AlexTheAnalyst/MySQL-YouTube-Series/blob/main/layoffs.csv
 - **Size:** 2,361 rows and 9 columns (before cleaning)
 
 | Column | Description |
